@@ -6,6 +6,19 @@ Built to demonstrate the **BMad Method** end-to-end on a real developer's daily 
 
 ---
 
+## Screenshots
+
+### Home — Light Mode
+![OpenLoop Home Light Mode](docs/screenshots/home-light.png)
+
+### Home — Dark Mode
+![OpenLoop Home Dark Mode](docs/screenshots/home-dark.png)
+
+### End of Day — Distinct Dusk Mode
+![OpenLoop End of Day Dusk Mode](docs/screenshots/end-of-day.png)
+
+---
+
 ## Why OpenLoop is different
 
 Generic todo apps flatten everything into `{ title, done }`. Real life has distinct shapes:
