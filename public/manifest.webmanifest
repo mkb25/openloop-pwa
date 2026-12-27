@@ -1,0 +1,17 @@
+{
+  "name": "OpenLoop — Life, Dev & Groceries",
+  "short_name": "OpenLoop",
+  "description": "Time-windowed groceries, open-loop dev tasks, books, courses, and a dusk-themed End of Day check-in.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f2ea",
+  "theme_color": "#2d5a4c",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
